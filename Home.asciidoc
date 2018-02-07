@@ -1,0 +1,6 @@
+Welcome to the PlotJuggler wiki!
+
+Most of the instructions about how to use PlotJuggler can be found here: https://facontidavide.github.io/PlotJuggler/
+
+Please do not hesitate to submit an issue if you have any problem or suggestion for improvement.
+
